@@ -37,12 +37,6 @@ Looking forward to starting my transformation journey!`;
       phone: "+91 98112 18842",
       whatsapp: "https://wa.me/919811218842",
       role: "Life Transformation Coach & Director"
-    },
-    {
-      name: "Ms. Poonam Modi", 
-      phone: "+91 99908 97076",
-      whatsapp: "https://wa.me/919990897076",
-      role: "Director, Nutrition Expert & Wellness Coach"
     }
   ];
 
@@ -57,12 +51,6 @@ Looking forward to starting my transformation journey!`;
       platform: "Instagram - Dr. Deepti Verma",
       handle: "@drdeeptivermaofficial", 
       url: "https://instagram.com/drdeeptivermaofficial",
-      icon: Instagram
-    },
-    {
-      platform: "Instagram - Poonam Modi",
-      handle: "@poonammodi.nutritionist",
-      url: "https://www.instagram.com/poonammodi.nutritionist", 
       icon: Instagram
     },
     {
