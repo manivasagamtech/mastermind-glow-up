@@ -2,6 +2,7 @@ import React from 'react';
 import { Award, BookOpen, Brain, PenLine, Star, ArrowUpRight } from 'lucide-react';
 import bookImage from '@/assets/book-launch.jpeg';
 import BookLaunchGallery from '@/components/BookLaunchGallery';
+import ThirteenLessonsBook from '@/components/ThirteenLessonsBook';
 
 const AMAZON_URL = 'https://www.amazon.in/Master-Your-Mind-Body-Create/dp/9371648147';
 
@@ -117,6 +118,8 @@ const BookSection = () => {
             </div>
           </div>
         </div>
+
+        <ThirteenLessonsBook />
 
         <BookLaunchGallery />
       </div>
